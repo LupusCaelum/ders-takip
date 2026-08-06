@@ -1,0 +1,14 @@
+allowBuilds:
+  better-sqlite3: true
+  esbuild: false
+  unrs-resolver: true
+  vue-demi: true
+minimumReleaseAgeExclude:
+  - '@nuxt/kit@4.5.2'
+  - '@nuxt/nitro-server@4.5.2'
+  - '@nuxt/schema@4.5.2'
+  - '@nuxt/vite-builder@4.5.2'
+  - nuxt@4.5.2
+  - '@nuxt/eslint-config@1.17.0'
+  - '@nuxt/eslint-plugin@1.17.0'
+  - '@nuxt/eslint@1.17.0'
